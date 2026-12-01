@@ -17,4 +17,5 @@
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="call_recording_file_location">已將通話錄音儲存至 <xliff:g id="filename">%s</xliff:g></string>
     <string name="onscreenStopCallRecordText">停止錄音</string>
+    <string name="recording_warning_title">啟用通話錄音？</string>
 </resources>
