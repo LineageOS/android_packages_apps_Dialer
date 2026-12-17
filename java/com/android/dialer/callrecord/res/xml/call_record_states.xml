@@ -583,6 +583,26 @@
     -->
     <country iso="gr" allowed="true" />
 
+    <!-- Enable recording for Guatemala:
+         Guatemala follows a civil law system in which conduct not prohibited by law is permitted
+         and only acts previously defined as crimes are punishable (Constitution of Guatemala,
+         Articles 5 and 17). Article 24 of the Constitution protects the secrecy of communications
+         against unauthorized interception and excludes illegally obtained evidence. Articles 217
+         and 219 of the Penal Code (Decreto 17-73) penalize opening communications not addressed to
+         the actor and intercepting, copying, or recording communications by fraudulent means
+         (third-party wiretapping). Recording a phone call to which one is a participant is not
+         defined as a criminal offense, though unauthorized public disclosure (Penal Code Arts. 220
+         and 222) and evidentiary admissibility in non-criminal disputes remain subject to legal
+         limits.
+
+         Constitution of Guatemala (Arts. 5, 17, 24):
+           https://www.constituteproject.org/constitution/Guatemala_1993
+
+         Penal Code of Guatemala (Decreto 17-73, Arts. 217-222):
+           https://www.oas.org/dil/esp/Codigo_Penal_Guatemala.pdf
+    -->
+    <country iso="gt" allowed="true" />
+
     <!-- Enable recording for Croatia:
          Article 143 of the Croatian Criminal Code, Paragraph 1 notes that the recording of another
          person's privately uttered words is a criminal offense, when said words are not 'intended
